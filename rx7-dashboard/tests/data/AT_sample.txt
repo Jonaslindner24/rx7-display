@@ -1,0 +1,7 @@
+2761369	Vienna	Vienna	Wien	48.20849	16.37208	P	PPLC	AT		09	900	90001		1691000		171	Europe/Vienna	2024-01-01
+7871230	Landstrasse	Landstrasse	Landstraße	48.1986	16.3969	P	PPLX	AT		09	900			0		175	Europe/Vienna	2024-01-01
+2767715	Schwechat	Schwechat		48.1394	16.4772	P	PPLA3	AT		03	307			18000		160	Europe/Vienna	2024-01-01
+2772400	Klosterneuburg	Klosterneuburg		48.3053	16.3256	P	PPLA3	AT		03	317			27000		190	Europe/Vienna	2024-01-01
+2778067	Graz	Graz		47.06667	15.45	P	PPLA	AT		06	601			260000		353	Europe/Vienna	2024-01-01
+2770000	Mödling	Moedling		48.0856	16.2857	P	PPLA3	AT		03	317			20000		200	Europe/Vienna	2024-01-01
+9999	Wienerberg	Wienerberg		48.15	16.35	T	HLL	AT		09				0		250	Europe/Vienna	2024-01-01

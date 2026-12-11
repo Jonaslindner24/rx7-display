@@ -1,0 +1,23 @@
+# /etc/rx7/rx7.conf  -- nach Änderung: sudo systemctl restart rx7-dashboard
+
+# Heim-Server (Empfänger für die Fahrtenbuch-Uploads). Nur diese Zeile anpassen, wenn sich die IP ändert:
+upload_url   = http://192.168.0.50:8080/api/upload
+upload_token = CHANGE_ME
+
+# Heim-WLAN(s), kommagetrennt (Upload wird nur dort versucht)
+home_wifi = MeinHeimWLAN
+
+# Nachlauf nach "Zündung aus" in Sekunden
+shutdown_delay_s = 300
+
+gps_device = /dev/ttyACM0
+data_dir   = /var/lib/rx7
+
+# DS18B20 (leer lassen, solange nicht eingebaut). IDs findest du mit: ls /sys/bus/w1/devices/
+coolant_id =
+oil_id     =
+
+# Kilometerstand des Tachos beim Einbau des Systems (Gesamt-km = diese Zahl + alle geloggten Fahrten)
+odo_base_km = 0
+# Ortsdatenbank (mit tools/import_places aus GeoNames AT.txt erzeugt), leer = <data_dir>/places.db
+places_db =

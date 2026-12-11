@@ -1,0 +1,18 @@
+[Unit]
+Description=RX-7 FC Dashboard (Fahrtenbuch + Telemetrie)
+# Bewusst KEIN network-online.target: Der Start soll sofort erfolgen, das WLAN wird nur für den Upload gebraucht.
+After=local-fs.target
+DefaultDependencies=yes
+
+[Service]
+Type=simple
+# root: Systemzeit per GPS setzen (clock_settime) und "systemctl poweroff" ausführen
+User=root
+ExecStart=/opt/rx7/rx7-dashboard --config /etc/rx7/rx7.conf
+Restart=always
+RestartSec=2
+TimeoutStopSec=5
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=RX-7 Fahrtenbuch Empfaenger (Heim-Server)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/opt/rx7/rx7-receiver --port 8080 --token CHANGE_ME --dir /var/lib/rx7-empfang
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
